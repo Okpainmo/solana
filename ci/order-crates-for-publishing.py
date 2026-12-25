@@ -12,6 +12,8 @@ import json
 import subprocess
 import sys;
 
+import utils.transport
+import utils.session
 real_file = os.path.realpath(__file__)
 ci_path = os.path.dirname(real_file)
 src_root = os.path.dirname(ci_path)
