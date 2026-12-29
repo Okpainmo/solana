@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": "node init && docusaurus start",
-    "build": "node init && docusaurus build",
+    "start": "node initiate && docusaurus start",
+    "build": "node initiate && docusaurus build",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
     "help": "docusaurus --help",
